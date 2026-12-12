@@ -1,0 +1,103 @@
+function data()
+return { 
+		boundingInfo = { 
+			bbMax = { 1.5, 1.5, 1.5, },
+			bbMin = { -1.5, -1.5, -1.5, },
+		},
+		collider = { 
+			params = { 
+				halfExtents = { 1.5, 1.5, 1.5, },
+			},
+			transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			type = "BOX",
+		},
+		lods = {
+			{ 
+				node = { 
+					children = {
+						{ 
+							materials = { "/mat/missing_object.mtl", },
+							mesh = "/msh/cube_1x1_lod0.msh",
+							name = "cube_1x1_lod0_1",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+					},
+					name = "RootNode",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				},
+				visibleFrom = 0,
+				visibleTo = 500,
+			},
+		},
+		metadata = { 
+			availability = { 
+				yearFrom = 1,
+				yearTo = 1,
+			},
+			cost = { 
+				price = 0,
+			},
+			description = { 
+				name = _("man_pb_menu"),
+			},
+			landVehicle = { 
+				brakeDeceleration = 2.5,
+				curveSpeedScale = 1,
+				engines = { },
+				friction = 0.02,
+				topSpeed = 0,
+				weightEmpty = 0,
+				weightMaxPayload = 0,
+			},
+			maintenance = { 
+				lifespan = 0,
+				runningCosts = 0,
+			},
+			railVehicle = { 
+				config = { 
+					axles = { },
+					fakeBogies = { },
+				},
+			},
+			soundConfig = { 
+				soundSet = { 
+					name = "",
+				},
+			},
+			transformatorConfig = { 
+				skipFromLod = 1,
+				transformator = { 
+					name = "::/vehicle/tram/shared/default_tram.trf",
+				},
+			},
+			transportVehicle = { 
+				carrier = "ROAD",
+				compartments = {
+					{ 
+						loadConfigs = {
+							{ 
+								cargoEntry = { 
+									capacity = 4,
+									cargoTypeSet = { 
+										cargoClassesExcluded = { },
+										cargoClassesIncluded = { },
+										cargoTypesExcluded = { },
+										cargoTypesIncluded = { "::/cargos/goods/goods.cargo", },
+									},
+									loadIndicator = "",
+									seats = { },
+								},
+								toHide = { },
+							},
+						},
+					},
+				},
+				engineTransportModes = { },
+				entrances = { },
+				filterTags = { },
+				transportModes = { "TRUCK", },
+			},
+		},
+		version = 2,
+	}
+end

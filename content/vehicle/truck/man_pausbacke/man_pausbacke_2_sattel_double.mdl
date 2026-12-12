@@ -1,0 +1,746 @@
+function data()
+return { 
+		boundingInfo = { 
+			bbMax = { 3.54, 1.31, 3.3, },
+			bbMin = { -10.6661, -1.31, 0, },
+		},
+		collider = { 
+			params = { 
+				halfExtents = { 3.12742, 1.19968, 1.54397, },
+			},
+			transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			type = "BOX",
+		},
+		lods = {
+			{ 
+				node = { 
+					children = {
+						{ 
+							children = {
+								{ 
+									materials = { "mat/rumpf2.mtl", },
+									mesh = "msh/rumpf_sattel_doppel_lod0.msh",
+									name = "rumpf_sattel_doppel_lod0_2",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+						{ 
+							materials = { "mat/beweglich_licht.mtl", },
+							mesh = "msh/licht_rumpf_lod0.msh",
+							name = "rumpf_lod0_1",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+								{ 
+									materials = { "mat/rumpf2.mtl", },
+									mesh = "msh/innen_lod0.msh",
+									name = "innen_lod0_3",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{ 
+									materials = { "mat/beweglich.mtl", },
+									mesh = "msh/rad_lod0.msh",
+									name = "rad_lod0_4",
+									transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 2.33132, -0.9263, 0.525418, 1, },
+								},
+								{ 
+									materials = { "mat/beweglich.mtl", },
+									mesh = "msh/rad_lod0.msh",
+									name = "rad_lod0_5",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 2.33132, 0.9263, 0.525418, 1, },
+								},
+								{ 
+									materials = { "mat/beweglich.mtl", },
+									mesh = "msh/achse_lod0.msh",
+									name = "achse_lod0_6",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.725822, 0, 0.525418, 1, },
+								},
+								{ 
+									materials = { "mat/beweglich.mtl", },
+									mesh = "msh/achse_lod0.msh",
+									name = "achse_lod0_7",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -2.08707, 0, 0.525418, 1, },
+								},
+								{ 
+									materials = { "mat/truck_lights.mtl", },
+									mesh = "msh/licht_sattel_doppel_lod0.msh",
+									name = "licht_sattel_doppel_lod0_8",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{ 
+									animations = { 
+										brake_lights_off = { 
+											interpolation = "NEAREST",
+											params = { 
+												id = "::/vehicle/shared/ani/brake_lights_off.ani",
+											},
+											type = "FILE_REF",
+										},
+										brake_lights_on = { 
+											interpolation = "NEAREST",
+											params = { 
+												id = "::/vehicle/shared/ani/brake_lights_on.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "::/vehicle/truck/emissive/truck_brake_lights.mtl", },
+									mesh = "msh/bremse_sattel_doppel_lod0.msh",
+									name = "bremse_sattel_doppel_lod0_9",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{ 
+									animations = { 
+										blink_lights_right_off = { 
+											interpolation = "NEAREST",
+											params = { 
+												id = "::/vehicle/shared/ani/blink_lights_right_off.ani",
+											},
+											type = "FILE_REF",
+										},
+										blink_lights_right_on = { 
+											interpolation = "NEAREST",
+											params = { 
+												id = "::/vehicle/shared/ani/blink_lights_right_on.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "::/vehicle/truck/emissive/truck_all_lights.mtl", },
+									mesh = "msh/blinker_rechts_sattel_doppel_lod0.msh",
+									name = "blinker_rechts_sattel_doppel_lod0_10",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{ 
+									animations = { 
+										blink_lights_left_off = { 
+											interpolation = "NEAREST",
+											params = { 
+												id = "::/vehicle/shared/ani/blink_lights_left_off.ani",
+											},
+											type = "FILE_REF",
+										},
+										blink_lights_left_on = { 
+											interpolation = "NEAREST",
+											params = { 
+												id = "::/vehicle/shared/ani/blink_lights_left_on.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "::/vehicle/truck/emissive/truck_all_lights.mtl", },
+									mesh = "msh/blinker_links_sattel_doppel_lod0.msh",
+									name = "blinker_links_sattel_doppel_lod0_11",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{ 
+									materials = { "mat/fenster.mtl", },
+									mesh = "msh/fenster_lod0.msh",
+									name = "fenster_lod0_12",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+							},
+							name = "LKW",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+						{ 
+							children = {
+								{ 
+									materials = { "mat/sattel.mtl", },
+									mesh = "msh/haenger_sattel_kurz_lod0.msh",
+									name = "haenger_sattel_kurz_lod0_14",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{ 
+									materials = { "mat/sattel.mtl", },
+									mesh = "msh/kipper_sattel_lod0.msh",
+									name = "kipper_sattel_lod0_15",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{ 
+									materials = { "mat/beweglich.mtl", },
+									mesh = "msh/achse_lod0.msh",
+									name = "achse_lod0_16",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -2.39668, 0, 0.525418, 1, },
+								},
+								{ 
+									materials = { "mat/beweglich.mtl", },
+									mesh = "msh/achse_lod0.msh",
+									name = "achse_lod0_17",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -3.74918, 0, 0.525418, 1, },
+								},
+								{ 
+									materials = { "mat/sattel.mtl", },
+									mesh = "msh/staender_ein_lod0.msh",
+									name = "staender_ein_lod0_18",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{ 
+									materials = { "::/vehicle/truck/emissive/truck_all_lights.mtl", },
+									mesh = "msh/licht_sattel_lod0.msh",
+									name = "licht_sattel_lod0_19",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{ 
+									animations = { 
+										brake_lights_off = { 
+											interpolation = "NEAREST",
+											params = { 
+												id = "::/vehicle/shared/ani/brake_lights_off.ani",
+											},
+											type = "FILE_REF",
+										},
+										brake_lights_on = { 
+											interpolation = "NEAREST",
+											params = { 
+												id = "::/vehicle/shared/ani/brake_lights_on.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "::/vehicle/truck/emissive/truck_brake_lights.mtl", },
+									mesh = "msh/bremse_sattel_lod0.msh",
+									name = "bremse_sattel_lod0_20",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{ 
+									animations = { 
+										blink_lights_right_off = { 
+											interpolation = "NEAREST",
+											params = { 
+												id = "::/vehicle/shared/ani/blink_lights_right_off.ani",
+											},
+											type = "FILE_REF",
+										},
+										blink_lights_right_on = { 
+											interpolation = "NEAREST",
+											params = { 
+												id = "::/vehicle/shared/ani/blink_lights_right_on.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "::/vehicle/truck/emissive/truck_all_lights.mtl", },
+									mesh = "msh/blinker_rechts_sattel_lod0.msh",
+									name = "blinker_rechts_sattel_lod0_21",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{ 
+									animations = { 
+										blink_lights_left_off = { 
+											interpolation = "NEAREST",
+											params = { 
+												id = "::/vehicle/shared/ani/blink_lights_left_off.ani",
+											},
+											type = "FILE_REF",
+										},
+										blink_lights_left_on = { 
+											interpolation = "NEAREST",
+											params = { 
+												id = "::/vehicle/shared/ani/blink_lights_left_on.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "::/vehicle/truck/emissive/truck_all_lights.mtl", },
+									mesh = "msh/blinker_links_sattel_lod0.msh",
+									name = "blinker_links_sattel_lod0_22",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+							},
+							name = "Sattel",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -5.39988, 0, 0, 1, },
+						},
+					},
+					name = "RootNode",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				},
+				visibleFrom = 0,
+				visibleTo = 150,
+			},
+			{ 
+				node = { 
+					children = {
+						{ 
+							children = {
+								{ 
+									materials = { "mat/rumpf2.mtl", },
+									mesh = "msh/rumpf_sattel_doppel_lod1.msh",
+									name = "rumpf_sattel_doppel_lod1_2",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{ 
+									materials = { "mat/beweglich.mtl", },
+									mesh = "msh/rad_lod1.msh",
+									name = "rad_lod1_3",
+									transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 2.33132, -0.9263, 0.525418, 1, },
+								},
+								{ 
+									materials = { "mat/beweglich.mtl", },
+									mesh = "msh/rad_lod1.msh",
+									name = "rad_lod1_4",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 2.33132, 0.9263, 0.525418, 1, },
+								},
+								{ 
+									materials = { "mat/beweglich.mtl", },
+									mesh = "msh/achse_lod1.msh",
+									name = "achse_lod1_5",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.725822, 0, 0.525418, 1, },
+								},
+								{ 
+									materials = { "mat/beweglich.mtl", },
+									mesh = "msh/achse_lod1.msh",
+									name = "achse_lod1_6",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -2.08707, 0, 0.525418, 1, },
+								},
+								{ 
+									materials = { "::/vehicle/truck/emissive/truck_all_lights.mtl", },
+									mesh = "msh/licht_sattel_doppel_lod0.msh",
+									name = "licht_sattel_doppel_lod0_7",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{ 
+									animations = { 
+										blink_lights_right_off = { 
+											interpolation = "NEAREST",
+											params = { 
+												id = "::/vehicle/shared/ani/blink_lights_right_off.ani",
+											},
+											type = "FILE_REF",
+										},
+										blink_lights_right_on = { 
+											interpolation = "NEAREST",
+											params = { 
+												id = "::/vehicle/shared/ani/blink_lights_right_on.ani",
+											},
+											type = "FILE_REF",
+										},
+										brake_lights_off = { 
+											interpolation = "NEAREST",
+											params = { 
+												id = "::/vehicle/shared/ani/brake_lights_off.ani",
+											},
+											type = "FILE_REF",
+										},
+										brake_lights_on = { 
+											interpolation = "NEAREST",
+											params = { 
+												id = "::/vehicle/shared/ani/brake_lights_on.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "::/vehicle/truck/emissive/truck_brake_lights.mtl", },
+									mesh = "msh/bremse_sattel_doppel_lod0.msh",
+									name = "bremse_sattel_doppel_lod0_8",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{ 
+									animations = { 
+										blink_lights_left_off = { 
+											interpolation = "NEAREST",
+											params = { 
+												id = "::/vehicle/shared/ani/blink_lights_left_off.ani",
+											},
+											type = "FILE_REF",
+										},
+										blink_lights_left_on = { 
+											interpolation = "NEAREST",
+											params = { 
+												id = "::/vehicle/shared/ani/blink_lights_left_on.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "::/vehicle/truck/emissive/truck_all_lights.mtl", },
+									mesh = "msh/blinker_rechts_sattel_doppel_lod0.msh",
+									name = "blinker_rechts_sattel_doppel_lod0_9",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{ 
+									materials = { "::/vehicle/truck/emissive/truck_all_lights.mtl", },
+									mesh = "msh/blinker_links_sattel_doppel_lod0.msh",
+									name = "blinker_links_sattel_doppel_lod0_10",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+							},
+							name = "LKW",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+						{ 
+							children = {
+								{ 
+									materials = { "mat/sattel.mtl", },
+									mesh = "msh/haenger_sattel_kurz_lod1.msh",
+									name = "haenger_sattel_kurz_lod1_12",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{ 
+									materials = { "mat/sattel.mtl", },
+									mesh = "msh/kipper_sattel_lod1.msh",
+									name = "kipper_sattel_lod1_13",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{ 
+									materials = { "mat/beweglich.mtl", },
+									mesh = "msh/achse_lod1.msh",
+									name = "achse_lod1_14",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -2.39668, 0, 0.525418, 1, },
+								},
+								{ 
+									materials = { "mat/beweglich.mtl", },
+									mesh = "msh/achse_lod1.msh",
+									name = "achse_lod1_15",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -3.74918, 0, 0.525418, 1, },
+								},
+								{ 
+									materials = { "::/vehicle/truck/emissive/truck_all_lights.mtl", },
+									mesh = "msh/licht_sattel_lod0.msh",
+									name = "licht_sattel_lod0_16",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{ 
+									animations = { 
+										blink_lights_right_off = { 
+											interpolation = "NEAREST",
+											params = { 
+												id = "::/vehicle/shared/ani/blink_lights_right_off.ani",
+											},
+											type = "FILE_REF",
+										},
+										blink_lights_right_on = { 
+											interpolation = "NEAREST",
+											params = { 
+												id = "::/vehicle/shared/ani/blink_lights_right_on.ani",
+											},
+											type = "FILE_REF",
+										},
+										brake_lights_off = { 
+											interpolation = "NEAREST",
+											params = { 
+												id = "::/vehicle/shared/ani/brake_lights_off.ani",
+											},
+											type = "FILE_REF",
+										},
+										brake_lights_on = { 
+											interpolation = "NEAREST",
+											params = { 
+												id = "::/vehicle/shared/ani/brake_lights_on.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "::/vehicle/truck/emissive/truck_brake_lights.mtl", },
+									mesh = "msh/bremse_sattel_lod0.msh",
+									name = "bremse_sattel_lod0_17",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{ 
+									animations = { 
+										blink_lights_left_off = { 
+											interpolation = "NEAREST",
+											params = { 
+												id = "::/vehicle/shared/ani/blink_lights_left_off.ani",
+											},
+											type = "FILE_REF",
+										},
+										blink_lights_left_on = { 
+											interpolation = "NEAREST",
+											params = { 
+												id = "::/vehicle/shared/ani/blink_lights_left_on.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "::/vehicle/truck/emissive/truck_all_lights.mtl", },
+									mesh = "msh/blinker_rechts_sattel_lod0.msh",
+									name = "blinker_rechts_sattel_lod0_18",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{ 
+									materials = { "::/vehicle/truck/emissive/truck_all_lights.mtl", },
+									mesh = "msh/blinker_links_sattel_lod0.msh",
+									name = "blinker_links_sattel_lod0_19",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+							},
+							name = "Sattel",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -5.39988, 0, 0, 1, },
+						},
+					},
+					name = "RootNode",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				},
+				visibleFrom = 150,
+				visibleTo = 250,
+			},
+			{ 
+				node = { 
+					children = {
+						{ 
+							children = {
+								{ 
+									materials = { "mat/rumpf2.mtl", },
+									mesh = "msh/rumpf_sattel_doppel_lod2.msh",
+									name = "rumpf_sattel_doppel_lod2_2",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{ 
+									materials = { "mat/beweglich.mtl", },
+									mesh = "msh/rad_lod2.msh",
+									name = "rad_lod2_3",
+									transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 2.33132, -0.9263, 0.525418, 1, },
+								},
+								{ 
+									materials = { "mat/beweglich.mtl", },
+									mesh = "msh/rad_lod2.msh",
+									name = "rad_lod2_4",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 2.33132, 0.9263, 0.525418, 1, },
+								},
+								{ 
+									materials = { "mat/beweglich.mtl", },
+									mesh = "msh/achse_lod2.msh",
+									name = "achse_lod2_5",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.725822, 0, 0.525418, 1, },
+								},
+								{ 
+									materials = { "mat/beweglich.mtl", },
+									mesh = "msh/achse_lod2.msh",
+									name = "achse_lod2_6",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -2.08707, 0, 0.525418, 1, },
+								},
+							},
+							name = "LKW",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+						{ 
+							children = {
+								{ 
+									materials = { "mat/sattel.mtl", },
+									mesh = "msh/haenger_sattel_kurz_lod2.msh",
+									name = "haenger_sattel_kurz_lod2_8",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{ 
+									materials = { "mat/sattel.mtl", },
+									mesh = "msh/kipper_sattel_lod2.msh",
+									name = "kipper_sattel_lod2_9",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{ 
+									materials = { "mat/beweglich.mtl", },
+									mesh = "msh/achse_lod1.msh",
+									name = "achse_lod1_10",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -2.39668, 0, 0.525418, 1, },
+								},
+								{ 
+									materials = { "mat/beweglich.mtl", },
+									mesh = "msh/achse_lod1.msh",
+									name = "achse_lod1_11",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -3.74918, 0, 0.525418, 1, },
+								},
+							},
+							name = "Haenger",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -5.39988, 0, 0, 1, },
+						},
+					},
+					name = "RootNode",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				},
+				visibleFrom = 250,
+				visibleTo = 1000,
+			},
+		},
+		metadata = { 
+			availability = { 
+				yearFrom = 1957,
+				yearTo = 1967,
+			},
+			cost = { 
+				price = -1,
+			},
+			description = { 
+				description = _("man_pb_1_desc"),
+				name = _("man_pb_sattel_2_name"),
+			},
+			emissions = { 
+				noise = { 
+					idle = -1,
+					power = -1,
+					score = -1,
+					speed = -1,
+				},
+				pollution = { 
+					idle = -1,
+					power = -1,
+					score = -1,
+					speed = -1,
+				},
+			},
+			landVehicle = { 
+				curveSpeedScale = 1,
+				engines = {
+					{ 
+						power = 170,
+						tractiveEffort = 57,
+						type = "DIESEL",
+					},
+				},
+				topSpeed = 22.2222,
+				weightEmpty = 24100,
+				weightMaxPayload = 0,
+			},
+			loadIndicator = { 
+				configs = { 
+					bay_0 = { 
+						cargoBay = { 
+							bbMax = { 5.48682, 1.15, 2.1, },
+							bbMin = { -5.37891, -1.15, 1.5, },
+							cargoFormats = { "MEDIUM4x1", "MEDIUM2x1", },
+							childId = "Sattel",
+							gridSize = { },
+							sizePolicy = "STRETCH",
+							type = "LEVEL",
+						},
+					},
+					bay_1 = { 
+						cargoBay = { 
+							bbMax = { 5.48682, 1.15, 2.1, },
+							bbMin = { -5.37891, -1.15, 1.5, },
+							cargoFormats = { "MEDIUM4x1", "MEDIUM2x1", },
+							childId = "Sattel",
+							gridSize = { },
+							sizePolicy = "STRETCH",
+							type = "LEVEL",
+						},
+					},
+					bay_2 = { 
+						cargoBay = { 
+							bbMax = { 5.48682, 1.15, 2.1, },
+							bbMin = { -5.37891, -1.15, 1.5, },
+							cargoFormats = { "MEDIUM4x1", "MEDIUM2x1", },
+							childId = "Sattel",
+							gridSize = { },
+							sizePolicy = "STRETCH",
+							type = "LEVEL",
+						},
+					},
+				},
+				slots = { },
+			},
+			maintenance = { 
+				lifespan = 21915,
+				runningCosts = -1,
+			},
+			roadVehicle = { 
+				config = { 
+					axles = { "achse_lod0_6", "achse_lod0_7", "achse_lod0_16", "achse_lod0_17", "achse_lod1_5", "achse_lod1_6", "achse_lod1_14", "achse_lod1_15", "achse_lod2_5", "achse_lod2_6", },
+					fakeBogies = {
+						{
+							{ 
+								group = "Sattel",
+								offset = -0.648005,
+								position = 0,
+							},
+						},
+						{
+							{ 
+								group = "Sattel",
+								offset = -0.648005,
+								position = 0,
+							},
+						},
+						{
+							{ 
+								group = "Haenger",
+								offset = -0.648005,
+								position = 0,
+							},
+						},
+					},
+					steeringParts = { },
+					wheels = { "rad_lod0_4", "rad_lod0_5", "rad_lod1_3", "rad_lod1_4", "rad_lod2_3", "rad_lod2_4", },
+				},
+			},
+			seatProvider = { 
+				crewModels = { },
+				drivingLicense = "TRUCK",
+				seats = {
+					{ 
+						animation = "driving_upright",
+						crew = true,
+						group = "LKW",
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 2.5, 0.56, 0.9, 1, },
+					},
+				},
+			},
+			soundConfig = { 
+				soundSet = { 
+					name = "::/vehicle/truck/shared/sound/truck_modern.snd",
+				},
+			},
+			transformatorConfig = { 
+				skipFromLod = 1,
+				transformator = { 
+					name = "::/vehicle/shared/default_road.trf",
+				},
+			},
+			transportVehicle = { 
+				carrier = "ROAD",
+				compartments = {
+					{ 
+						loadConfigs = {
+							{ 
+								cargoEntry = { 
+									capacity = 108,
+									cargoTypeSet = { 
+										cargoClassesExcluded = { },
+										cargoClassesIncluded = { },
+										cargoTypesExcluded = { },
+										cargoTypesIncluded = { "::/cargos/coal/coal.cargo", },
+									},
+									loadIndicator = "bay_0",
+									seats = { },
+								},
+								toHide = { },
+							},
+							{ 
+								cargoEntry = { 
+									capacity = 108,
+									cargoTypeSet = { 
+										cargoClassesExcluded = { },
+										cargoClassesIncluded = { },
+										cargoTypesExcluded = { },
+										cargoTypesIncluded = { "::/cargos/iron_ore/iron_ore.cargo", },
+									},
+									loadIndicator = "bay_1",
+									seats = { },
+								},
+								toHide = { },
+							},
+							{ 
+								cargoEntry = { 
+									capacity = 108,
+									cargoTypeSet = { 
+										cargoClassesExcluded = { },
+										cargoClassesIncluded = { },
+										cargoTypesExcluded = { },
+										cargoTypesIncluded = { "::/cargos/stone/stone.cargo", },
+									},
+									loadIndicator = "bay_2",
+									seats = { },
+								},
+								toHide = { },
+							},
+						},
+					},
+				},
+				engineTransportModes = { "TRUCK", },
+				entrances = { },
+				filterTags = { "default", },
+				groupFileName = "/vehicle/truck/MAN_Pausbacke/menu_pausbacke.mdl",
+				loadSpeed = 3,
+				transportModes = { "TRUCK", },
+			},
+		},
+		version = 2,
+	}
+end
