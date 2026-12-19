@@ -1,0 +1,22 @@
+{
+    "name": "MAN \"chubby cheek\"",
+    "summary": "Versatile trucks introduced at the end of 1950's",
+    "description": "This mod adds MAN trucks known as \"chubby cheek\". They had different model numbers. The design of the new model family was similar to the heavier hooded wagons. To emphasize the family resemblance, it received slight bulges at the front corners - where the fenders ended on the hood - which earned the nickname of the vehicles equipped in this way.",
+    "localization" : {
+        "de": {
+            "name": "MAN \"Pausbacke\"",
+            "summary": "Vielseitige LKW die Ende der 1950er Jahre auf den Markt kamen",
+            "description": "Dieser Mod fügt MAN Lastwagen hinzu, die unter dem Namen \"Pausbacke\" bekannt wurden. Sie hatten verschiedene Modellnummern. Konstruktiv ähnelte die neue Modellfamilie den schwereren Haubenwagen. Zur Betonung der Familienähnlichkeit erhielt sie an den vorderen Ecken – dort wo beim Hauber die Kotflügel endeten – leichte Ausbuchtungen, die den so ausgestatteten Fahrzeugen den Spitznamen einbrachten."
+        }
+    },
+    "authors": [
+        {
+            "name": "ModWerkstatt",
+            "role": "CREATOR"
+        }
+    ],
+    "tags": [
+        "Truck"
+    ],
+    "url": "https://modwerkstatt.com/downloads/tpf3/man-pausbacke"
+}

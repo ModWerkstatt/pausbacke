@@ -20,50 +20,56 @@ return {
 								{ 
 									materials = { "mat/rumpf4.mtl", },
 									mesh = "msh/rumpf_sattel_doppel_lod0.msh",
-									name = "rumpf_sattel_doppel_lod0_2",
+									name = "body",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
 								},
-						{ 
-							materials = { "mat/beweglich_licht.mtl", },
-							mesh = "msh/licht_rumpf_lod0.msh",
-							name = "rumpf_lod0_1",
-							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
-						},
+								{ 
+									materials = { "mat/beweglich_licht.mtl", },
+									mesh = "msh/rumpf_licht_lod0.msh",
+									name = "rumpf_licht",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
 								{ 
 									materials = { "mat/rumpf4.mtl", },
 									mesh = "msh/innen_lod0.msh",
-									name = "innen_lod0_3",
+									name = "interior",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
 								},
 								{ 
 									materials = { "mat/beweglich.mtl", },
 									mesh = "msh/rad_lod0.msh",
-									name = "rad_lod0_4",
+									name = "wheel_right",
 									transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 2.33132, -0.9263, 0.525418, 1, },
 								},
 								{ 
 									materials = { "mat/beweglich.mtl", },
 									mesh = "msh/rad_lod0.msh",
-									name = "rad_lod0_5",
+									name = "wheel_left",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 2.33132, 0.9263, 0.525418, 1, },
 								},
 								{ 
 									materials = { "mat/beweglich.mtl", },
 									mesh = "msh/achse_lod0.msh",
-									name = "achse_lod0_6",
+									name = "axle_1",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.725822, 0, 0.525418, 1, },
 								},
 								{ 
 									materials = { "mat/beweglich.mtl", },
 									mesh = "msh/achse_lod0.msh",
-									name = "achse_lod0_7",
+									name = "axle_2",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -2.08707, 0, 0.525418, 1, },
 								},
 								{ 
-									materials = { "::/vehicle/truck/emissive/truck_all_lights.mtl", },
-									mesh = "msh/licht_sattel_doppel_lod0.msh",
-									name = "licht_sattel_doppel_lod0_8",
+									materials = { "mat/truck_lights.mtl", },
+									mesh = "msh/licht_rumpf_weiss_lod0.msh",
+									name = "universal_headlights",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{ 
+									materials = { "mat/truck_lights.mtl", },
+									mesh = "msh/licht_rumpf_rot_lod0.msh",
+									name = "universal_taillights",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.23, 0, 0, 1, },
 								},
 								{ 
 									animations = { 
@@ -134,11 +140,11 @@ return {
 								{ 
 									materials = { "mat/fenster.mtl", },
 									mesh = "msh/fenster_lod0.msh",
-									name = "fenster_lod0_12",
+									name = "fenster",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
 								},
 							},
-							name = "LKW",
+							name = "lkw",
 							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
 						},
 						{ 
@@ -146,7 +152,7 @@ return {
 								{ 
 									materials = { "mat/sattel.mtl", },
 									mesh = "msh/haenger_sattel_kurz_lod0.msh",
-									name = "haenger_sattel_kurz_lod0_14",
+									name = "haenger_sattel_kurz",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
 								},
 								{ 
@@ -158,23 +164,23 @@ return {
 								{ 
 									materials = { "mat/beweglich.mtl", },
 									mesh = "msh/achse_lod0.msh",
-									name = "achse_lod0_16",
+									name = "haenger_axle_1",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -2.39668, 0, 0.525418, 1, },
 								},
 								{ 
 									materials = { "mat/beweglich.mtl", },
 									mesh = "msh/achse_single_lod0.msh",
-									name = "achse_single_lod0_17",
+									name = "deichsel_axle",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -3.74918, 0, 0.525418, 1, },
 								},
 								{ 
 									materials = { "mat/sattel.mtl", },
 									mesh = "msh/staender_ein_lod0.msh",
-									name = "staender_ein_lod0_18",
+									name = "haenger_staender_ein",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
 								},
 								{ 
-									materials = { "::/vehicle/truck/emissive/truck_all_lights.mtl", },
+									materials = { "mat/truck_lights.mtl", },
 									mesh = "msh/licht_sattel_lod0.msh",
 									name = "licht_sattel_lod0_19",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
@@ -246,7 +252,7 @@ return {
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
 								},
 							},
-							name = "Sattel",
+							name = "sattel",
 							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -5.39988, 0, 0, 1, },
 						},
 					},
@@ -264,38 +270,44 @@ return {
 								{ 
 									materials = { "mat/rumpf4.mtl", },
 									mesh = "msh/rumpf_sattel_doppel_lod1.msh",
-									name = "rumpf_sattel_doppel_lod1_2",
+									name = "body",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
 								},
 								{ 
 									materials = { "mat/beweglich.mtl", },
 									mesh = "msh/rad_lod1.msh",
-									name = "rad_lod1_3",
+									name = "wheel_right",
 									transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 2.33132, -0.9263, 0.525418, 1, },
 								},
 								{ 
 									materials = { "mat/beweglich.mtl", },
 									mesh = "msh/rad_lod1.msh",
-									name = "rad_lod1_4",
+									name = "wheel_right",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 2.33132, 0.9263, 0.525418, 1, },
 								},
 								{ 
 									materials = { "mat/beweglich.mtl", },
 									mesh = "msh/achse_lod1.msh",
-									name = "achse_lod1_5",
+									name = "axle_1",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.725822, 0, 0.525418, 1, },
 								},
 								{ 
 									materials = { "mat/beweglich.mtl", },
 									mesh = "msh/achse_lod1.msh",
-									name = "achse_lod1_6",
+									name = "axle_2",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -2.08707, 0, 0.525418, 1, },
 								},
 								{ 
 									materials = { "mat/truck_lights.mtl", },
-									mesh = "msh/licht_sattel_single_lod0.msh",
-									name = "licht_sattel_single_lod0_7",
+									mesh = "msh/licht_rumpf_weiss_lod0.msh",
+									name = "universal_headlights",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{ 
+									materials = { "mat/truck_lights.mtl", },
+									mesh = "msh/licht_rumpf_rot_lod0.msh",
+									name = "universal_taillights",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.23, 0, 0, 1, },
 								},
 								{ 
 									animations = { 
@@ -364,7 +376,7 @@ return {
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
 								},
 							},
-							name = "LKW",
+							name = "lkw",
 							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
 						},
 						{ 
@@ -372,7 +384,7 @@ return {
 								{ 
 									materials = { "mat/sattel.mtl", },
 									mesh = "msh/haenger_sattel_kurz_lod1.msh",
-									name = "haenger_sattel_kurz_lod1_12",
+									name = "haenger_sattel_kurz",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
 								},
 								{ 
@@ -384,7 +396,7 @@ return {
 								{ 
 									materials = { "mat/beweglich.mtl", },
 									mesh = "msh/achse_lod1.msh",
-									name = "achse_lod1_14",
+									name = "haenger_axle_1",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -2.39668, 0, 0.525418, 1, },
 								},
 								{ 
@@ -394,7 +406,7 @@ return {
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -3.74918, 0, 0.525418, 1, },
 								},
 								{ 
-									materials = { "::/vehicle/truck/emissive/truck_all_lights.mtl", },
+									materials = { "mat/truck_lights.mtl", },
 									mesh = "msh/licht_sattel_lod0.msh",
 									name = "licht_sattel_lod0_16",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
@@ -466,7 +478,7 @@ return {
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
 								},
 							},
-							name = "Sattel",
+							name = "sattel",
 							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -5.39988, 0, 0, 1, },
 						},
 					},
@@ -484,35 +496,35 @@ return {
 								{ 
 									materials = { "mat/rumpf4.mtl", },
 									mesh = "msh/rumpf_sattel_doppel_lod2.msh",
-									name = "rumpf_sattel_doppel_lod2_2",
+									name = "body",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
 								},
 								{ 
 									materials = { "mat/beweglich.mtl", },
 									mesh = "msh/rad_lod2.msh",
-									name = "rad_lod2_3",
+									name = "wheel_right",
 									transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 2.33132, -0.9263, 0.525418, 1, },
 								},
 								{ 
 									materials = { "mat/beweglich.mtl", },
 									mesh = "msh/rad_lod2.msh",
-									name = "rad_lod2_4",
+									name = "wheel_right",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 2.33132, 0.9263, 0.525418, 1, },
 								},
 								{ 
 									materials = { "mat/beweglich.mtl", },
 									mesh = "msh/achse_lod2.msh",
-									name = "achse_lod2_5",
+									name = "axle_1",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.725822, 0, 0.525418, 1, },
 								},
 								{ 
 									materials = { "mat/beweglich.mtl", },
 									mesh = "msh/achse_lod2.msh",
-									name = "achse_lod2_6",
+									name = "axle_2",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -2.08707, 0, 0.525418, 1, },
 								},
 							},
-							name = "LKW",
+							name = "lkw",
 							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
 						},
 						{ 
@@ -520,7 +532,7 @@ return {
 								{ 
 									materials = { "mat/sattel.mtl", },
 									mesh = "msh/haenger_sattel_kurz_lod2.msh",
-									name = "haenger_sattel_kurz_lod2_8",
+									name = "haenger_sattel_kurz",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
 								},
 								{ 
@@ -542,7 +554,7 @@ return {
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -3.74918, 0, 0.525418, 1, },
 								},
 							},
-							name = "Haenger",
+							name = "haenger",
 							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -5.39988, 0, 0, 1, },
 						},
 					},
@@ -579,6 +591,42 @@ return {
 					speed = -1,
 				},
 			},
+			lightSourceList = {
+				lights = {
+					{
+						angleMax = 40,
+						angleMin = 1,
+						color = { 1, 0.926131, 0.580392, },
+						invertMask = false,
+						lightId = "",
+						mask = 2,
+						meshId = "universal_headlights",
+						mode = "LIGHT",
+						radius = 1.95,
+						strength = 2,
+						transf = { 0.985, 0, -0.173, 0, 0, 1, 0, 0, 0.173, 0, 0.985, 0, 3.42, 0.92, 0.94, 1, },
+						type = "SPOT",
+						visibleFrom = -1,
+						visibleTo = -1,
+					},
+					{
+						angleMax = 40,
+						angleMin = 1,
+						color = { 1, 0.926131, 0.580392, },
+						invertMask = false,
+						lightId = "",
+						mask = 2,
+						meshId = "universal_headlights",
+						mode = "LIGHT",
+						radius = 1.95,
+						strength = 2,
+						transf = { 0.985, 0, -0.173, 0, 0, 1, 0, 0, 0.173, 0, 0.985, 0, 3.42, -0.92, 0.94, 1, },
+						type = "SPOT",
+						visibleFrom = -1,
+						visibleTo = -1,
+					},
+				},
+			},
 			landVehicle = { 
 				curveSpeedScale = 1,
 				engines = {
@@ -598,32 +646,32 @@ return {
 			},
 			roadVehicle = { 
 				config = { 
-					axles = { "achse_lod0_6", "achse_lod0_7", "achse_lod0_16", "achse_single_lod0_17", "achse_lod1_5", "achse_lod1_6", "achse_lod1_14", "achse_single_lod1_15", "achse_lod2_5", "achse_lod2_6", "achse_lod2_10", "achse_single_lod2_11", },
+					axles = { "axle_1", "axle_2", "haenger_axle_1", "deichsel_axle", "axle_1", "axle_2", "haenger_axle_1", "achse_single_lod1_15", "axle_1", "axle_2", "achse_lod2_10", "achse_single_lod2_11", },
 					fakeBogies = {
 						{
 							{ 
-								group = "Sattel",
+								group = "sattel",
 								offset = -0.648005,
 								position = 0,
 							},
 						},
 						{
 							{ 
-								group = "Sattel",
+								group = "sattel",
 								offset = -0.648005,
 								position = 0,
 							},
 						},
 						{
 							{ 
-								group = "Haenger",
+								group = "haenger",
 								offset = -0.648005,
 								position = 0,
 							},
 						},
 					},
 					steeringParts = { },
-					wheels = { "rad_lod0_4", "rad_lod0_5", "rad_lod1_3", "rad_lod1_4", "rad_lod2_3", "rad_lod2_4", },
+					wheels = { "wheel_right", "wheel_left", },
 				},
 			},
 			seatProvider = { 
@@ -633,7 +681,7 @@ return {
 					{ 
 						animation = "driving_upright",
 						crew = true,
-						group = "LKW",
+						group = "lkw",
 						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 2.5, 0.56, 0.9, 1, },
 					},
 				},
@@ -644,7 +692,7 @@ return {
 				},
 			},
 			transformatorConfig = { 
-				skipFromLod = 1,
+				skipFromLod = 2,
 				transformator = { 
 					name = "::/vehicle/shared/default_road.trf",
 				},
@@ -702,7 +750,7 @@ return {
 				engineTransportModes = { "TRUCK", },
 				entrances = { },
 				filterTags = { "default", },
-				groupFileName = "/vehicle/truck/MAN_Pausbacke/menu_pausbacke.mdl",
+				groupFileName = "menu_pausbacke.mdl",
 				loadSpeed = 3,
 				transportModes = { "TRUCK", },
 			},

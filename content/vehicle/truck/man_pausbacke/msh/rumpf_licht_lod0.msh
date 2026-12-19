@@ -4,44 +4,44 @@ return {
 			{ 
 				indices = { 
 					normal = { 
-						count = 336,
-						offset = 1848,
+						count = 1968,
+						offset = 9144,
 					},
 					position = { 
-						count = 336,
-						offset = 1176,
+						count = 1968,
+						offset = 5208,
 					},
 					tangent = { 
-						count = 336,
-						offset = 2184,
+						count = 1968,
+						offset = 11112,
 					},
 					uv0 = { 
-						count = 336,
-						offset = 1512,
+						count = 1968,
+						offset = 7176,
 					},
 				},
 			},
 		},
 		vertexAttr = { 
 			normal = { 
-				count = 24,
+				count = 1032,
 				numComp = 3,
-				offset = 640,
+				offset = 2320,
 			},
 			position = { 
-				count = 384,
+				count = 1392,
 				numComp = 3,
 				offset = 0,
 			},
 			tangent = { 
-				count = 512,
+				count = 1856,
 				numComp = 4,
-				offset = 664,
+				offset = 3352,
 			},
 			uv0 = { 
-				count = 256,
+				count = 928,
 				numComp = 2,
-				offset = 384,
+				offset = 1392,
 			},
 		},
 	}
