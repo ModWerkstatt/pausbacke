@@ -530,26 +530,30 @@ return {
 						loadConfigs = {
 							{ 
 								cargoEntry = { 
-									capacity = 52,
+									capacity = 28,
 									cargoTypeSet = { 
 										cargoClassesExcluded = { },
 										cargoClassesIncluded = { },
 										cargoTypesExcluded = { },
-										cargoTypesIncluded = { "::/cargos/food/food.cargo", },
+										cargoTypesIncluded = {  "::/cargos/beverages/beverages.cargo", "::/cargos/fish/fish.cargo", "::/cargos/meat/meat.cargo", "::/cargos/vegetables/vegetables.cargo", },
 									},
 									loadIndicator = "",
 									seats = { },
 								},
 								toHide = { },
 							},
+						},
+					},
+					{ 
+						loadConfigs = {
 							{ 
 								cargoEntry = { 
-									capacity = 52,
+									capacity = 28,
 									cargoTypeSet = { 
 										cargoClassesExcluded = { },
 										cargoClassesIncluded = { },
 										cargoTypesExcluded = { },
-										cargoTypesIncluded = { "::/cargos/grain/grain.cargo", },
+										cargoTypesIncluded = { "::/cargos/beverages/beverages.cargo", "::/cargos/fish/fish.cargo", "::/cargos/meat/meat.cargo", "::/cargos/vegetables/vegetables.cargo", },
 									},
 									loadIndicator = "",
 									seats = { },

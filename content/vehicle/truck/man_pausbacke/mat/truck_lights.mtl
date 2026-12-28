@@ -1,44 +1,42 @@
 function data()
-return {
+return { 
 		__version = "",
 		order = 0,
-		params = {
-			emissive_scale = {
+		params = { 
+			emissive_scale = { 
 				fragmentProperties = {
-					{
+					{ 
 						emissiveScale = { 12, 12, 12, },
-                        fromTime = -1,
-                        toTime = -1,
 					},
 				},
 			},
-			light_receiver = {
+			light_receiver = { 
 				fragmentProperties = {
-					{
+					{ 
 						isLegacyMaterial = false,
 						lightMask = 2,
 					},
 				},
 			},
-			map_emissive = {
-				fragmentSamplers = {
-					emissiveTex = {
+			map_emissive = { 
+				fragmentSamplers = { 
+					emissiveTex = { 
 						fileName = "::/vehicle/truck/emissive/tex/truck_all_lights.dds",
 						type = "TWOD",
 					},
 				},
 			},
-			polygon_offset = {
+			polygon_offset = { 
 				fragmentProperties = {
-					{
+					{ 
 						factor = -1,
 						units = -1,
 					},
 				},
 			},
-			two_sided = {
+			two_sided = { 
 				fragmentProperties = {
-					{
+					{ 
 						flipNormal = false,
 					},
 				},

@@ -575,9 +575,22 @@ return {
 					speed = -1,
 				},
 			},
-			lightSourceList = {
+			landVehicle = { 
+				curveSpeedScale = 1,
+				engines = {
+					{ 
+						power = 170,
+						tractiveEffort = 57,
+						type = "DIESEL",
+					},
+				},
+				topSpeed = 22.2222,
+				weightEmpty = 24100,
+				weightMaxPayload = 0,
+			},
+			lightSourceList = { 
 				lights = {
-					{
+					{ 
 						angleMax = 40,
 						angleMin = 1,
 						color = { 1, 0.926131, 0.580392, },
@@ -593,7 +606,7 @@ return {
 						visibleFrom = -1,
 						visibleTo = -1,
 					},
-					{
+					{ 
 						angleMax = 40,
 						angleMin = 1,
 						color = { 1, 0.926131, 0.580392, },
@@ -611,48 +624,13 @@ return {
 					},
 				},
 			},
-			landVehicle = { 
-				curveSpeedScale = 1,
-				engines = {
-					{ 
-						power = 170,
-						tractiveEffort = 57,
-						type = "DIESEL",
-					},
-				},
-				topSpeed = 22.2222,
-				weightEmpty = 24100,
-				weightMaxPayload = 0,
-			},
 			loadIndicator = { 
 				configs = { 
 					bay_0 = { 
 						cargoBay = { 
 							bbMax = { 5.48682, 1.15, 2.1, },
 							bbMin = { -5.37891, -1.15, 1.5, },
-							cargoFormats = { "MEDIUM4x1", "MEDIUM2x1", },
-							childId = "sattel",
-							gridSize = { },
-							sizePolicy = "STRETCH",
-							type = "LEVEL",
-						},
-					},
-					bay_1 = { 
-						cargoBay = { 
-							bbMax = { 5.48682, 1.15, 2.1, },
-							bbMin = { -5.37891, -1.15, 1.5, },
-							cargoFormats = { "MEDIUM4x1", "MEDIUM2x1", },
-							childId = "sattel",
-							gridSize = { },
-							sizePolicy = "STRETCH",
-							type = "LEVEL",
-						},
-					},
-					bay_2 = { 
-						cargoBay = { 
-							bbMax = { 5.48682, 1.15, 2.1, },
-							bbMin = { -5.37891, -1.15, 1.5, },
-							cargoFormats = { "MEDIUM4x1", "MEDIUM2x1", },
+							cargoFormats = { "RECT_20x5", },
 							childId = "sattel",
 							gridSize = { },
 							sizePolicy = "STRETCH",
@@ -729,39 +707,11 @@ return {
 									capacity = 108,
 									cargoTypeSet = { 
 										cargoClassesExcluded = { },
-										cargoClassesIncluded = { },
-										cargoTypesExcluded = { },
-										cargoTypesIncluded = { "::/cargos/coal/coal.cargo", },
+										cargoClassesIncluded = { "BULK", },
+										cargoTypesExcluded = { "::/cargos/fertilizer/fertilizer.cargo", "::/cargos/sawdust/sawdust.cargo", "::/cargos/cement/cement.cargo", "::/cargos/grain/grain.cargo", },
+										cargoTypesIncluded = { },
 									},
 									loadIndicator = "bay_0",
-									seats = { },
-								},
-								toHide = { },
-							},
-							{ 
-								cargoEntry = { 
-									capacity = 108,
-									cargoTypeSet = { 
-										cargoClassesExcluded = { },
-										cargoClassesIncluded = { },
-										cargoTypesExcluded = { },
-										cargoTypesIncluded = { "::/cargos/iron_ore/iron_ore.cargo", },
-									},
-									loadIndicator = "bay_1",
-									seats = { },
-								},
-								toHide = { },
-							},
-							{ 
-								cargoEntry = { 
-									capacity = 108,
-									cargoTypeSet = { 
-										cargoClassesExcluded = { },
-										cargoClassesIncluded = { },
-										cargoTypesExcluded = { },
-										cargoTypesIncluded = { "::/cargos/stone/stone.cargo", },
-									},
-									loadIndicator = "bay_2",
 									seats = { },
 								},
 								toHide = { },
