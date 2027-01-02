@@ -1,14 +1,14 @@
 function data()
 return { 
 		boundingInfo = { 
-			bbMax = { 3.54, 1.31, 3.3, },
-			bbMin = { -10.6661, -1.31, 0, },
+			bbMax = { 10.42, 5.41951, 4.44407, },
+			bbMin = { -10.901, -5.41951, -4.41929, },
 		},
 		collider = { 
 			params = { 
-				halfExtents = { 3.12742, 1.19968, 1.54397, },
+				halfExtents = { 7.21695, 1.42496, 1.22631, },
 			},
-			transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -3.68404, 0, 1.20477, 1, },
 			type = "BOX",
 		},
 		lods = {
@@ -63,6 +63,12 @@ return {
 									materials = { "mat/truck_lights.mtl", },
 									mesh = "msh/licht_sattel_doppel_lod0.msh",
 									name = "licht_sattel_doppel_lod0_8",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{ 
+									materials = { "mat/truck_lights.mtl", },
+									mesh = "msh/licht_rumpf_weiss_lod0.msh",
+									name = "universal_headlights",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
 								},
 								{ 
@@ -298,6 +304,12 @@ return {
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
 								},
 								{ 
+									materials = { "mat/truck_lights.mtl", },
+									mesh = "msh/licht_rumpf_weiss_lod0.msh",
+									name = "universal_headlights",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{ 
 									animations = { 
 										blink_lights_right_off = { 
 											interpolation = "NEAREST",
@@ -507,6 +519,12 @@ return {
 									name = "axle_2",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -2.08707, 0, 0.525418, 1, },
 								},
+								{ 
+									materials = { "mat/truck_lights.mtl", },
+									mesh = "msh/licht_rumpf_weiss_lod0.msh",
+									name = "universal_headlights",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
 							},
 							name = "lkw",
 							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
@@ -574,6 +592,10 @@ return {
 					score = -1,
 					speed = -1,
 				},
+			},
+			extent = { 
+				bbMax = { 3.53291, 1.42496, 2.43108, },
+				bbMin = { -10.901, -1.42496, -0.0215324, },
 			},
 			landVehicle = { 
 				curveSpeedScale = 1,

@@ -1,14 +1,14 @@
 function data()
 return { 
 		boundingInfo = { 
-			bbMax = { 3.54, 1.31, 3.3, },
-			bbMin = { -4.21, -1.31, 0, },
+			bbMax = { 10.42, 5.41951, 4.44407, },
+			bbMin = { -4.27067, -5.41951, -4.41929, },
 		},
 		collider = { 
 			params = { 
-				halfExtents = { 3.12742, 1.19968, 1.54397, },
+				halfExtents = { 3.90179, 1.42496, 1.23674, },
 			},
-			transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.368882, 0, 1.21521, 1, },
 			type = "BOX",
 		},
 		lods = {
@@ -429,9 +429,26 @@ return {
 					speed = -1,
 				},
 			},
-			lightSourceList = {
+			extent = { 
+				bbMax = { 3.53291, 1.42496, 2.45195, },
+				bbMin = { -4.27067, -1.42496, -0.0215324, },
+			},
+			landVehicle = { 
+				curveSpeedScale = 1,
+				engines = {
+					{ 
+						power = 154,
+						tractiveEffort = 47,
+						type = "DIESEL",
+					},
+				},
+				topSpeed = 22.2222,
+				weightEmpty = 16000,
+				weightMaxPayload = 0,
+			},
+			lightSourceList = { 
 				lights = {
-					{
+					{ 
 						angleMax = 40,
 						angleMin = 1,
 						color = { 1, 0.926131, 0.580392, },
@@ -447,7 +464,7 @@ return {
 						visibleFrom = -1,
 						visibleTo = -1,
 					},
-					{
+					{ 
 						angleMax = 40,
 						angleMin = 1,
 						color = { 1, 0.926131, 0.580392, },
@@ -464,19 +481,6 @@ return {
 						visibleTo = -1,
 					},
 				},
-			},
-			landVehicle = { 
-				curveSpeedScale = 1,
-				engines = {
-					{ 
-						power = 154,
-						tractiveEffort = 47,
-						type = "DIESEL",
-					},
-				},
-				topSpeed = 22.2222,
-				weightEmpty = 16000,
-				weightMaxPayload = 0,
 			},
 			loadIndicator = { 
 				configs = { 
